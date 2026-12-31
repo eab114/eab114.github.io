@@ -68,15 +68,14 @@ h1{font-size:clamp(2.4rem,4.7vw,4.9rem);line-height:1.02}
 
 .places,.path,.writing{list-style:none;margin:0;padding:0}
 .places{margin-top:2.5rem}
-.places li{border-top:1px solid var(--rule);padding:1.25rem 0;display:grid;grid-template-columns:1fr auto;gap:.25rem 1.5rem}
+.places li{border-top:1px solid var(--rule);padding:1.25rem 0;display:grid;grid-template-columns:1fr;gap:.25rem}
 .places h3{margin:0;font-size:1.2rem;font-weight:700;font-stretch:108%}
 .places li{scroll-margin-top:12vh;border-left:4px solid transparent;margin:0 -1rem 0 -1.25rem;padding-left:1rem;padding-right:1rem}
 .places li:target{border-left-color:var(--accent);background:var(--lift)}
 .places li:focus{outline:none}
 .places p{margin:0}
-.places .clock{grid-column:2;grid-row:1/3;text-align:right;color:var(--muted);font-size:.95rem;line-height:1.4}
-.places time{display:block;font-size:1.15rem;font-weight:600;font-variant-numeric:tabular-nums;color:var(--text)}
-.places .line{grid-column:1;color:var(--muted)}
+.places .ask{margin-top:.75rem;font-size:1.2rem;line-height:1.4}.places .ask strong{color:var(--accent)}
+.places .line{color:var(--muted)}
 .places dl{grid-column:1/-1;margin:.75rem 0 0}
 .places dl div{display:grid;grid-template-columns:7.5rem 1fr;gap:0 1rem;padding:.35rem 0}
 .places dt{color:var(--muted)}.places dd{margin:0}
