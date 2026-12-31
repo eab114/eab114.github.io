@@ -111,6 +111,7 @@ article li{margin-bottom:.75rem}
 <main id="main">
 <article><h1>Page not found.</h1><p>That page has moved or no longer exists.</p><p><a href="/">Go to the home page</a></p></article>
 </main>
-<footer><p>&copy; 2026 Edward B. Aparis. Views here are my own and do not represent my employer.</p></footer>
+<footer><p>&copy; <span id="year">2026</span> Edward B. Aparis. Views here are my own and do not represent my employer.</p></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear()</script>
 </body>
 </html>
